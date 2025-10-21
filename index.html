@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>وقاية للرعاية المنزلية</title>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      background-color: #f9fcff;
+      color: #003366;
+      scroll-behavior: smooth;
+    }
+    header {
+      background-color: #e6f2ff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 40px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    header img {
+      height: 60px;
+    }
+    nav a {
+      color: #003366;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 600;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1588776814546-ec9d3b0ed2f1?auto=format&fit=crop&w=1200&q=60') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      background-blend-mode: multiply;
+      background-color: rgba(0,51,102,0.6);
+    }
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 20px;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #003366;
+      margin-bottom: 40px;
+    }
+    .services, .articles, .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 15px;
+    }
+    form {
+      background: white;
+      padding: 25px;
+      border-radius: 8px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    input, textarea {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    .fade {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 1s ease-out, transform 1s ease-out;
+    }
+    .fade.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="F71B2ACA-45FF-4E99-8010-69BD41620885.jpeg" alt="شعار وقاية">
+    <nav>
+      <a href="#services">الخدمات</a>
+      <a href="#awareness">التوعية</a>
+      <a href="#opinions">آراء العملاء</a>
+      <a href="#contact">اتصل بنا</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>وقاية للرعاية المنزلية</h1>
+    <p>نقدّم خدمات طبية وتمريضية منزلية وسحب تحاليل في كل أنحاء مصر</p>
+  </div>
+
+  <section id="services" class="fade">
+    <h2>خدماتنا</h2>
+    <div class="services">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1587502536263-9298df1a3b5c?auto=format&fit=crop&w=800&q=60" alt="تمريض منزلي">
+        <div class="card-content">
+          <h3>التمريض المنزلي</h3>
+          <p>طاقم تمريض محترف يقدم رعاية متكاملة داخل منزلك بأمان واحترافية.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1588776814546-ec9d3b0ed2f1?auto=format&fit=crop&w=800&q=60" alt="تحاليل">
+        <div class="card-content">
+          <h3>سحب التحاليل من المنزل</h3>
+          <p>نقوم بسحب العينات وإرسال النتائج دون الحاجة إلى الذهاب للمختبر.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=60" alt="رعاية طبية">
+        <div class="card-content">
+          <h3>رعاية طبية شاملة</h3>
+          <p>زيارات أطباء متخصصين وفحوصات منزلية دقيقة بأحدث الأجهزة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="awareness" class="fade">
+    <h2>التوعية الصحية</h2>
+    <div class="articles">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=800&q=60" alt="صحة القلب">
+        <div class="card-content">
+          <h3>العناية بصحة القلب</h3>
+          <p>تعرف على طرق الحفاظ على صحة القلب بالغذاء والنشاط اليومي.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1588776814546-ec9d3b0ed2f1?auto=format&fit=crop&w=800&q=60" alt="النظافة الشخصية">
+        <div class="card-content">
+          <h3>النظافة الشخصية</h3>
+          <p>النظافة هي خط الدفاع الأول ضد العدوى — احرص على غسل يديك باستمرار.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=60" alt="التغذية">
+        <div class="card-content">
+          <h3>التغذية السليمة</h3>
+          <p>تناول وجبات متوازنة للحفاظ على صحتك العامة ومناعتك الطبيعية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="opinions" class="fade">
+    <h2>آراء العملاء</h2>
+    <div class="testimonials">
+      <div class="card">
+        <div class="card-content">
+          <p>“خدمة ممتازة وتعامل راقٍ جدًا. الممرضة كانت محترفة وخلوقة.”</p>
+          <strong>- سارة من القاهرة</strong>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-content">
+          <p>“سحب التحليل تم بسرعة وفي راحة تامة. شكرًا وقاية.”</p>
+          <strong>- أحمد من العبور</strong>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-content">
+          <p>“خدمة الرعاية المنزلية ساعدتنا كتير مع والدتي المريضة. جزاكم الله خير.”</p>
+          <strong>- منى من المنصورة</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="fade">
+    <h2>اتصل بنا</h2>
+    <form onsubmit="showMessage(event)">
+      <input type="text" placeholder="الاسم" required>
+      <input type="email" placeholder="البريد الإلكتروني" required>
+      <textarea rows="4" placeholder="رسالتك"></textarea>
+      <button type="submit">إرسال</button>
+      <p id="msg" style="color:green; display:none; margin-top:10px;">✅ تم الإرسال بنجاح</p>
+    </form>
+  </section>
+
+  <footer>
+    © وقاية 2025 - جميع الحقوق محفوظة
+  </footer>
+
+  <script>
+    function showMessage(e){
+      e.preventDefault();
+      document.getElementById('msg').style.display = 'block';
+    }
+
+    const faders = document.querySelectorAll('.fade');
+    const appearOptions = { threshold: 0.2 };
+    const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      });
+    }, appearOptions);
+
+    faders.forEach(fader => { appearOnScroll.observe(fader); });
+  </script>
+
+</body>
+</html>
